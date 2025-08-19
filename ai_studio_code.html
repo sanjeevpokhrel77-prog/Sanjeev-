@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - RN Research Hub</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- ... (Header Navigation Code) ... -->
+
+    <main class="product-page-container">
+        <div class="product-layout">
+            
+            <!-- Left Side: PDF Preview -->
+            <div class="product-preview-wrapper">
+                <h3>Preview (First 3 Pages)</h3>
+                <div class="pdf-preview-box">
+                    <!-- 
+                        BACKEND TASK:
+                        - A PDF viewer (like PDF.js) should be initialized here.
+                        - It needs to dynamically load a specific 'preview' PDF file 
+                          associated with this product ID from the database.
+                        - The preview PDF should have a watermark applied by the server.
+                    -->
+                    <img src="assets/images/sample-pdf-preview.png" alt="PDF Preview" style="width:100%;">
+                </div>
+            </div>
+
+            <!-- Right Side: Purchase Details -->
+            <div class="product-details-wrapper">
+                <!-- BACKEND TASK: Product details below should be loaded from the database -->
+                <h1 class="product-title">Advanced Business Strategy Assignment</h1>
+                <p class="product-price">NPR 3000</p>
+                
+                <p class="product-short-description">
+                    A comprehensive analysis of strategic management frameworks, perfect for MBA students.
+                </p>
+
+                <div class="product-meta">
+                    <p><strong>Subject:</strong> Management</p>
+                    <p><strong>Course:</strong> MBA</p>
+                    <p><strong>Pages:</strong> 45</p>
+                    <p><strong>File Type:</strong> PDF</p>
+                </div>
+
+                <!-- 
+                    BACKEND TASK:
+                    - This button should have a product ID.
+                    - Clicking it should trigger a server request to add this item to the user's session/cart.
+                -->
+                <button class="btn btn-primary btn-full">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- ... (Full Description Tabs) ... -->
+
+    </main>
+
+    <!-- ... (Footer Code) ... -->
+</body>
+</html>
